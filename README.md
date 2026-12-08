@@ -26,25 +26,46 @@ products and order statuses.
 
 ## Getting started
 
+**The frontend and backend run as a single process.** Spring Boot serves the
+REST API and the static `index.html`/CSS/JS from the same server, so there is no
+separate frontend build or dev server. Start it once and open the app in your
+browser.
+
 ### Prerequisites
 
-- JDK 21+
-- Maven 3.9+ (or use the provided wrapper if present)
+- JDK 21+ (the build targets Java 21)
+- Maven 3.9+
 
-### Run the app
+### Quick start (one command)
+
+```bash
+./run.sh
+```
+
+This script builds the jar if needed and starts the app. Then open
+<http://localhost:8080>.
+
+On Windows, use `bash run.sh` (Git Bash/WSL) or the Maven commands below.
+
+### Run with Maven
 
 ```bash
 mvn spring-boot:run
 ```
 
-Then open <http://localhost:8080>.
-
-### Build a runnable jar
+### Build and run a jar
 
 ```bash
 mvn clean package
 java -jar target/eplatform-0.0.1-SNAPSHOT.jar
 ```
+
+### Where to go
+
+| URL                              | What it is                    |
+|----------------------------------|-------------------------------|
+| <http://localhost:8080>          | Storefront (the frontend)     |
+| <http://localhost:8080/h2-console> | H2 database console         |
 
 By default the app stores data in `./data/eplatform` (H2 file database) and
 exposes the H2 console at <http://localhost:8080/h2-console> (JDBC URL

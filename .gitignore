@@ -1,0 +1,19 @@
+# Build output
+target/
+
+# Runtime database (H2)
+data/
+*.mv.db
+*.trace.db
+
+# Logs
+*.log
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Maven wrapper cache
+.mvn/wrapper/maven-wrapper.jar
