@@ -80,13 +80,4 @@ exposes the H2 console at <http://localhost:8080/h2-console> (JDBC URL
 
 The admin account also sees the **Admin** tab in the UI.
 
-## Configuration
-
-Key settings live in `src/main/resources/application.properties`:
-
-```properties
-spring.datasource.url=jdbc:h2:file:./data/eplatform;AUTO_SERVER=TRUE
-spring.jpa.hibernate.ddl-auto=update
-server.port=8080
-```
 
